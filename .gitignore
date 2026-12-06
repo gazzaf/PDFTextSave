@@ -1,0 +1,14 @@
+# Local Windows distribution files
+/Windows-x64/PDFTextSave.exe
+/Windows-x64/PDFTextSave.exe.config
+/Windows-x64/LICENSE.txt
+/Windows-x64/Tesseract/
+/Windows-x64/*.dll
+
+# Local build and editor outputs
+/bin/
+/obj/
+*.tmp
+*.bak
+*.zip
+*.tar.gz

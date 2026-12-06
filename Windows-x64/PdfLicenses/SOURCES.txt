@@ -1,0 +1,58 @@
+Windows PDF rendering dependencies
+
+HarfBuzzSharp 8.3.1.5 (MIT)
+https://www.nuget.org/packages/HarfBuzzSharp/8.3.1.5
+
+HarfBuzzSharp.NativeAssets.Win32 8.3.1.5 (MIT)
+https://www.nuget.org/packages/HarfBuzzSharp.NativeAssets.Win32/8.3.1.5
+
+Microsoft.Bcl.HashCode 6.0.0 (MIT)
+https://www.nuget.org/packages/Microsoft.Bcl.HashCode/6.0.0
+
+PdfPig 0.1.16 (Apache-2.0)
+https://www.nuget.org/packages/PdfPig/0.1.16
+
+PdfPig.Filters.Dct.JpegLibrary 0.1.16.1 (Apache-2.0)
+https://www.nuget.org/packages/PdfPig.Filters.Dct.JpegLibrary/0.1.16.1
+
+PdfPig.Filters.Jbig2.PdfboxJbig2 0.1.16.2 (Apache-2.0)
+https://www.nuget.org/packages/PdfPig.Filters.Jbig2.PdfboxJbig2/0.1.16.2
+
+PdfPig.Filters.Jpx.OpenJpeg 0.1.16.2 (BSD-2-Clause)
+https://www.nuget.org/packages/PdfPig.Filters.Jpx.OpenJpeg/0.1.16.2
+
+PdfPig.Rendering.Skia 0.1.16.8 (Apache-2.0)
+https://www.nuget.org/packages/PdfPig.Rendering.Skia/0.1.16.8
+
+SkiaSharp 3.119.4 (MIT)
+https://www.nuget.org/packages/SkiaSharp/3.119.4
+
+SkiaSharp.HarfBuzz 3.119.4 (MIT)
+https://www.nuget.org/packages/SkiaSharp.HarfBuzz/3.119.4
+
+SkiaSharp.NativeAssets.Win32 3.119.4 (MIT)
+https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/3.119.4
+
+System.Buffers 4.6.1 (MIT)
+https://www.nuget.org/packages/System.Buffers/4.6.1
+
+System.Memory 4.6.3 (MIT)
+https://www.nuget.org/packages/System.Memory/4.6.3
+
+System.Numerics.Vectors 4.6.1 (MIT)
+https://www.nuget.org/packages/System.Numerics.Vectors/4.6.1
+
+System.Runtime.CompilerServices.Unsafe 6.1.2 (MIT)
+https://www.nuget.org/packages/System.Runtime.CompilerServices.Unsafe/6.1.2
+
+harfbuzzsharp.nativeassets.win32-LICENSE.txt is reproduced in harfbuzzsharp-LICENSE.txt.
+PdfPig.Filters.Jbig2.PdfboxJbig2-LICENSE.txt is reproduced in PdfPig.Filters.Dct.JpegLibrary-LICENSE.txt.
+PdfPig.Rendering.Skia-LICENSE.txt is reproduced in PdfPig.Filters.Dct.JpegLibrary-LICENSE.txt.
+skiasharp-LICENSE.txt is reproduced in harfbuzzsharp-LICENSE.txt.
+skiasharp.harfbuzz-LICENSE.txt is reproduced in harfbuzzsharp-LICENSE.txt.
+skiasharp.nativeassets.win32-LICENSE.txt is reproduced in harfbuzzsharp-LICENSE.txt.
+skiasharp.nativeassets.win32-THIRD-PARTY-NOTICES.txt is reproduced in harfbuzzsharp.nativeassets.win32-THIRD-PARTY-NOTICES.txt.
+System.Buffers-LICENSE is reproduced in Microsoft.Bcl.HashCode-LICENSE.
+System.Memory-LICENSE is reproduced in Microsoft.Bcl.HashCode-LICENSE.
+System.Numerics.Vectors-LICENSE is reproduced in Microsoft.Bcl.HashCode-LICENSE.
+System.Runtime.CompilerServices.Unsafe-LICENSE is reproduced in Microsoft.Bcl.HashCode-LICENSE.

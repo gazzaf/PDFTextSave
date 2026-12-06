@@ -1,0 +1,67 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PDFTextSave.Desktop.MainWindow" Title="PDFTextSave" Width="1050" Height="720"
+        MinWidth="820" MinHeight="510" WindowStartupLocation="CenterScreen"
+        DragDrop.AllowDrop="True">
+  <Grid Margin="18" RowDefinitions="Auto,Auto,Auto,*,Auto" RowSpacing="10">
+    <Grid ColumnDefinitions="*,Auto">
+      <TextBlock Text="PDFTextSave" FontSize="28" FontWeight="Bold" />
+      <Button Grid.Column="1" Content="About" Click="About" ToolTip.Tip="View features, credits and license information." />
+    </Grid>
+    <Border Grid.Row="1" BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="1" CornerRadius="4" Padding="10">
+      <StackPanel Spacing="6">
+        <TextBlock Text="Load file" FontWeight="SemiBold" />
+        <Grid ColumnDefinitions="Auto,*,Auto,Auto,Auto" ColumnSpacing="8">
+          <Button x:Name="ChooseButton" Content="Choose file" Click="ChooseFile" ToolTip.Tip="Open a PDF or page image and start OCR." />
+          <TextBox Grid.Column="1" x:Name="SourceFile" IsReadOnly="True" PlaceholderText="Drop a PDF or page image here" AutomationProperties.Name="Source file" />
+          <CheckBox Grid.Column="2" x:Name="FinePrint" Content="Fine print (600 DPI)" ToolTip.Tip="Render small print at 600 DPI. Standard is 300 DPI." />
+          <Button Grid.Column="3" x:Name="ReprocessButton" Content="Reprocess PDF" Click="Reprocess" ToolTip.Tip="Run OCR again with the current settings." />
+          <Button Grid.Column="4" x:Name="CancelButton" Content="Cancel" Click="CancelWork" ToolTip.Tip="Stop the current operation." />
+        </Grid>
+      </StackPanel>
+    </Border>
+    <StackPanel Grid.Row="2" Spacing="4">
+      <TextBlock x:Name="Status" Text="Drop a PDF or page image here, or choose a file." FontWeight="SemiBold" />
+      <ProgressBar x:Name="Progress" Height="5" />
+    </StackPanel>
+    <Grid Grid.Row="3" ColumnDefinitions="*,*" RowDefinitions="Auto,*" ColumnSpacing="12" RowSpacing="5">
+      <TextBlock Text="Source page" FontWeight="Bold" VerticalAlignment="Center" />
+      <Grid Grid.Column="1" ColumnDefinitions="*,Auto" ColumnSpacing="6">
+        <TextBlock Text="Recognised Text" FontWeight="Bold" VerticalAlignment="Center" />
+        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+          <CheckBox x:Name="JoinLines" Content="Remove hard wrap" IsCheckedChanged="JoinChanged" ToolTip.Tip="Join lines that continue the same sentence. This also affects exports." />
+          <CheckBox x:Name="WrapLines" Content="Virtual line wrap" IsChecked="True" IsCheckedChanged="WrapChanged" ToolTip.Tip="Wrap long lines on screen." />
+        </StackPanel>
+      </Grid>
+      <Border Grid.Row="1" x:Name="Preview" Background="{DynamicResource SystemControlBackgroundChromeLowBrush}"
+              BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="1" ClipToBounds="True">
+        <ScrollViewer x:Name="PreviewScroll" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Disabled"
+                      HorizontalContentAlignment="Center" VerticalContentAlignment="Center" IsScrollInertiaEnabled="False">
+          <Image x:Name="PageImage" Stretch="Uniform" AutomationProperties.Name="Source page image" />
+        </ScrollViewer>
+      </Border>
+      <TextBox Grid.Row="1" Grid.Column="1" x:Name="Recognised" AcceptsReturn="True" TextWrapping="Wrap"
+               TextChanged="TextEdited" AutomationProperties.Name="Editable recognised text" />
+    </Grid>
+    <Grid Grid.Row="4" ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" RowSpacing="5">
+      <StackPanel Grid.ColumnSpan="2" Orientation="Horizontal" Spacing="7">
+        <Button x:Name="PreviousButton" Content="&lt; Previous" Click="Previous" ToolTip.Tip="Show the previous page." />
+        <TextBlock x:Name="PageNumber" Text="No pages" VerticalAlignment="Center" />
+        <Button x:Name="NextButton" Content="Next &gt;" Click="Next" ToolTip.Tip="Show the next page." />
+        <Button x:Name="GoToButton" Content="Go to page..." Click="GoTo" ToolTip.Tip="Jump to a page by number." />
+        <TextBlock Text="Zoom" VerticalAlignment="Center" Margin="8,0,0,0" />
+        <Slider x:Name="Zoom" Minimum="100" Maximum="600" Value="100" SmallChange="25" LargeChange="50" Width="136"
+                AutomationProperties.Name="Source page zoom" ToolTip.Tip="Fit the page or enlarge it up to 600%. Left-drag to pan. At Fit, the wheel changes pages." />
+        <TextBlock x:Name="ZoomLevel" Text="Fit" VerticalAlignment="Center" />
+      </StackPanel>
+      <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="7">
+        <Button x:Name="JpegButton" Content="Save JPEG..." Click="SaveJpeg" ToolTip.Tip="Save the current page, all pages, or a page range as JPEGs." />
+        <Button x:Name="PrintButton" Content="Print PDF..." Click="PrintPdf" ToolTip.Tip="Send rendered pages to the system's default printer." />
+      </StackPanel>
+      <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Spacing="7">
+        <Button x:Name="TextButton" Content="Save Text File" Click="SaveText" ToolTip.Tip="Save reviewed text from all pages as a UTF-8 file." />
+        <Button x:Name="WordButton" Content="Save Word document" Click="SaveWord" ToolTip.Tip="Save reviewed text from all pages as an editable Word document." />
+      </StackPanel>
+    </Grid>
+  </Grid>
+</Window>

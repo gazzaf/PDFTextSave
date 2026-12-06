@@ -1,0 +1,4 @@
+The English LSTM model is from tesseract-ocr/tessdata_best.
+https://github.com/tesseract-ocr/tessdata_best/blob/main/eng.traineddata
+Its SHA-256 is 8280AED0782FE27257A68EA10FE7EF324CA0F8D85BD2FD145D1C2B560BCB66BA.
+The model license is included in tessdata.

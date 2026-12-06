@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifiers>linux-x64;linux-arm64;osx-arm64;osx-x64</RuntimeIdentifiers>
+    <AssemblyName>PDFTextSave</AssemblyName>
+    <Product>PDFTextSave</Product>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DefineConstants>$(DefineConstants);PORTABLE_DESKTOP</DefineConstants>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.0" />
+    <PackageReference Include="PdfPig.Rendering.Skia" Version="0.1.16.8" />
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="8.3.1.5" />
+    <Compile Include="../Converter.cs;../OcrDocument.cs;../PdfRasterSource.cs;../TesseractOcr.cs;../SentenceLines.cs;../ExportFile.cs;../WordDocument.cs;../RasterOutput.cs" Link="Core/%(Filename)%(Extension)" />
+    <AvaloniaResource Include="Assets/*.png" />
+  </ItemGroup>
+</Project>

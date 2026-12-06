@@ -2,6 +2,8 @@
 
 PDFTextSave is a desktop tool for extracting editable text from PDFs and page images, and printing rendered pages, even when a PDF’s permissions restrict copying or printing. It processes documents locally using OCR, saves in various formats and works offline. It's compatible with Windows 11, Ubuntu and Mac. (Tested on Windows and Ubuntu - I don't have a Mac but it probably works.) Supports English only.
 
+![PDFTextSave on Windows 11 showing a sample PDF beside its recognised text](docs/pdftextsave-windows.jpg)
+
 ## Why I built it
 
 I paid solicitors to write a document for me but the PDF they supplied had its security settings block me from copying the text. My text that I own! I built PDFTextSave to allow me to copy any text directly from OCR rendered pages. The same approach lets the app print page images when the PDF’s permissions block printing from a PDF viewer.
